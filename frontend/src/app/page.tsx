@@ -1,4 +1,6 @@
 export const instant = false;
+
+import { connection } from "next/server";
 import AIChat from "@/components/AIChat";
 import ContactForm from "@/components/ContactForm";
 
@@ -59,6 +61,7 @@ async function getSkills(): Promise<Skill[]> {
 }
 
 export default async function Home() {
+  await connection();
   let projects: Project[] = [];
   let skills: Skill[] = [];
 
