@@ -24,10 +24,13 @@ type Skill = {
   created_at: string;
 };
 
+
 async function getProjects(): Promise<Project[]> {
   const apiUrl =
     process.env.API_SERVER_URL ?? process.env.NEXT_PUBLIC_API_URL;
-  if (!apiUrl) {
+  const publicApiUrl = process.env.NEXT_PUBLIC_API_URL;
+
+  if (!apiUrl || !publicApiUrl) {
     throw new Error("API URL is not configured.");
   }
 
@@ -39,8 +42,16 @@ async function getProjects(): Promise<Project[]> {
     throw new Error("Unable to retrieve projects from the API.");
   }
 
-  return response.json();
+  const projects: Project[] = await response.json();
+
+  return projects.map((project) => ({
+    ...project,
+    image_url: project.image_url
+      ? project.image_url.replace(apiUrl, publicApiUrl)
+      : null,
+  }));
 }
+
 
 async function getSkills(): Promise<Skill[]> {
   const apiUrl =
