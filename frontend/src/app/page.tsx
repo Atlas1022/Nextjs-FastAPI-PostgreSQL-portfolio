@@ -25,8 +25,8 @@ type Skill = {
 };
 
 async function getProjects(): Promise<Project[]> {
-  const apiUrl = process.env.NEXT_PUBLIC_API_URL;
-
+  const apiUrl =
+    process.env.API_SERVER_URL ?? process.env.NEXT_PUBLIC_API_URL;
   if (!apiUrl) {
     throw new Error("API URL is not configured.");
   }
@@ -43,7 +43,8 @@ async function getProjects(): Promise<Project[]> {
 }
 
 async function getSkills(): Promise<Skill[]> {
-  const apiUrl = process.env.NEXT_PUBLIC_API_URL;
+  const apiUrl =
+    process.env.API_SERVER_URL ?? process.env.NEXT_PUBLIC_API_URL;
 
   if (!apiUrl) {
     throw new Error("API URL is not configured.");
@@ -87,7 +88,7 @@ export default async function Home() {
 
   return (
     <main className="min-h-screen">
-      
+
       {/* Navigation */}
       <header className="sticky top-0 z-50 border-b border-slate-800 bg-[#0b1120]/95 backdrop-blur">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
@@ -116,7 +117,7 @@ export default async function Home() {
       </header>
 
 
-            
+
       {/* Hero section */}
       <section className="relative mx-auto max-w-6xl px-6 py-28 sm:py-36">
         <div className="max-w-3xl">
@@ -283,7 +284,7 @@ export default async function Home() {
                       Featured Project
                     </span>
                   )}
-{/* Project title and description 
+                  {/* Project title and description 
                   <h3 className="text-xl font-bold">
                     {project.title}
                   </h3>
