@@ -326,7 +326,7 @@ export default async function Home() {
                       href={project.project_url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-6 block font-semibold text-[#2563eb] hover:text-[#1e40af]"
+                      className="mt-6 block font-semibold text-blue-600 hover:text-blue-800"
                     >
                       View Project →
                     </a>
