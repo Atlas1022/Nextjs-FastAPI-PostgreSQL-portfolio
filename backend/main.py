@@ -276,7 +276,7 @@ def admin_login(
         value=session_token,
         max_age=SESSION_MAX_AGE,
         httponly=True,
-        secure=False,  # Change to True in production (HTTPS)
+        secure=True,  # Change to True in production (HTTPS)
         samesite="lax",
         path="/"
     )
@@ -302,7 +302,7 @@ def admin_logout(response: Response):
         key=SESSION_COOKIE_NAME,
         path="/",
         httponly=True,
-        secure=False,
+        secure=True,
         samesite="lax"
     )
 
