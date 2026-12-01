@@ -277,7 +277,7 @@ def admin_login(
         max_age=SESSION_MAX_AGE,
         httponly=True,
         secure=True,  # Change to True in production (HTTPS)
-        samesite="lax",
+        samesite="none",
         path="/"
     )
 
@@ -303,7 +303,7 @@ def admin_logout(response: Response):
         path="/",
         httponly=True,
         secure=True,
-        samesite="lax"
+        samesite="none"
     )
 
     return {
