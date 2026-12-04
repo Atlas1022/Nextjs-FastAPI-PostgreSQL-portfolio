@@ -170,9 +170,19 @@ export default async function Home() {
           <h2 className="text-3xl font-bold">About Me</h2>
 
           <p className="mt-5 max-w-3xl leading-8 text-slate-600">
-            I am a full-stack web developer interested in building
-            reliable web applications, designing clean user interfaces,
-            and developing efficient backend systems.
+            Hi, I'm Abdelrahman Zaid — a passionate and self-taught Full Stack Developer 
+            with a deep love for technology and building meaningful digital experiences.  
+            I specialize in HTML, CSS, JavaScript, Next.js, Tailwind CSS, Python, Django, FastAPI, PostgreSQL, Redis, 
+             and the MERN Stack (MongoDB, Express.js, React, Node.js). 
+             Over time, I’ve honed my skills in creating modern, responsive, 
+             and user-friendly websites that combine clean design with powerful functionality. 
+             I’m also familiar with Git and version control, 
+             allowing me to collaborate effectively and manage projects efficiently.
+
+            My journey as a developer has been fueled by curiosity, 
+            dedication, and the drive to continuously learn new technologies. 
+            Whether it’s crafting beautiful frontends or building robust backends, 
+            I love turning ideas into reality through code and innovation.
           </p>
         </div>
       </section>
