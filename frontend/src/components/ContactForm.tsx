@@ -143,6 +143,7 @@ export default function ContactForm() {
         </div>
 
         <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+          {/* Contact Information and Instructions 
           <div className="space-y-6">
             <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
               <p className="text-sm font-semibold text-slate-400">
@@ -178,7 +179,7 @@ export default function ContactForm() {
               </p>
             </div>
           </div>
-
+          */}  
           <form
             onSubmit={handleSubmit}
             className="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 shadow-2xl sm:p-8"
